@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "bytx-trader": {
+      "command": "uvx",
+      "args": [
+        "--refresh-package",
+        "bytx",
+        "--refresh-package",
+        "bytx-trader",
+        "--from",
+        "bytx-trader@latest",
+        "bytx-trader-mcp"
+      ]
+    }
+  }
+}

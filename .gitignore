@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.idea/
+uv.lock
+.env*
+/crypto/
+.pytest_cache/
